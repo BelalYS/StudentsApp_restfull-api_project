@@ -1,0 +1,24 @@
+﻿# 1. Security First: Ignore configuration and sensitive data 🔐
+appsettings.json
+appsettings.Development.json
+App.config
+*.user
+*.userprefs
+*.suo
+
+# 2. IDE Folders: Ignore personal Visual Studio/IDE settings 💻
+.vs/
+.idea/
+.vscode/
+
+# 3. Build Results: Ignore auto-generated binary and temporary files 🏗️
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+TestResults/
+
+# 4. Local Databases: Ignore local database files 🗄️
+*.mdf
+*.ldf
+*.sdf
